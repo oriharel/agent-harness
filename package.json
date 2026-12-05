@@ -1,0 +1,22 @@
+{
+  "name": "agent-harness",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "typecheck": "bun check"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "ai": "^7.1.1",
+    "zod": "^4.6.7"
+  }
+}
